@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+output*/
+outputs/
+*.pt
+*.pth
+*.log
+# Regenerated from the included source data.
+datasets/*/*_Data.npy
+datasets/*/*_Data.json
+datasets/*/*filter_flags.csv
+raw_data/
